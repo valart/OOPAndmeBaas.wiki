@@ -1,0 +1,1 @@
+Antud ülikooli projekti eesmärgiks oli luua Java keeles tarkvara, mis võtab ühendust andmebaasiga ning lubab viia läbi erinevad muudatusi baasi sees.
